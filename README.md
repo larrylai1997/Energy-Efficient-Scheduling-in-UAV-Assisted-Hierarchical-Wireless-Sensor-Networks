@@ -1,14 +1,14 @@
 # Energy-Efficient Scheduling in UAV-Assisted Hierarchical Wireless Sensor Networks
 
-**[MATLAB project and code updates](https://github.com/larrylai1997/KTPSO-UAV-WSN)** · **[Project website](https://larrylai1997.github.io/KTPSO-UAV-WSN/)** · [IEEE Xplore](https://ieeexplore.ieee.org/document/10445189/) · [Read the paper (PDF)](https://s2.smu.edu/~jiazhang/Papers/JiaZhang-UAV.pdf)
+**[KTPSO-UAV-WSN · MATLAB project](https://github.com/larrylai1997/KTPSO-UAV-WSN)** · **[Project website](https://larrylai1997.github.io/KTPSO-UAV-WSN/)** · [Full text (PDF)](https://s2.smu.edu/~jiazhang/Papers/JiaZhang-UAV.pdf) · [BibTeX](https://larrylai1997.github.io/KTPSO-UAV-WSN/paper.bib)
 
 Rui Lai, Boyuan Zhang, Guanghong Gong, Haitao Yuan, Jinhong Yang, Jia Zhang, and MengChu Zhou
 
-*IEEE Internet of Things Journal*, vol. 11, no. 11, pp. 20194–20206, June 2024
+*IEEE Internet of Things Journal* (**IEEE IoTJ**), 11(11), 20194–20206, June 2024 · [DOI 10.1109/JIOT.2024.3369722](https://doi.org/10.1109/JIOT.2024.3369722)
 
-DOI [10.1109/JIOT.2024.3369722](https://doi.org/10.1109/JIOT.2024.3369722)
+This guide explains how the paper's energy-efficient UAV-assisted hierarchical architecture for wireless sensor networks (**EUW**) uses knowledge transfer-based particle swarm optimization (**KTPSO**). It connects each scheduling decision to the equations and experiments that describe it.
 
-This repository is a reading guide to the paper. It covers the scheduling problem, the role of knowledge transfer, and the experimental design. For implementation status and future MATLAB releases, see [KTPSO-UAV-WSN](https://github.com/larrylai1997/KTPSO-UAV-WSN). The [original supplementary material](https://ieeexplore.ieee.org/document/10445189/) accompanies the journal article.
+For the original supplementary files, see [IEEE Xplore](https://ieeexplore.ieee.org/document/10445189/). Follow the [MATLAB repository](https://github.com/larrylai1997/KTPSO-UAV-WSN) for implementation status and future releases.
 
 ## Why plan the network and the flight together?
 
