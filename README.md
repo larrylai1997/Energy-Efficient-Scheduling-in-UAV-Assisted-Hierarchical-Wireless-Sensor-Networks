@@ -8,7 +8,9 @@ Rui Lai, Boyuan Zhang, Guanghong Gong, Haitao Yuan, Jinhong Yang, Jia Zhang, and
 
 This guide explains how the paper's energy-efficient UAV-assisted hierarchical architecture for wireless sensor networks (**EUW**) uses knowledge transfer-based particle swarm optimization (**KTPSO**). It connects each scheduling decision to the equations and experiments that describe it.
 
-For the original supplementary files, see [IEEE Xplore](https://ieeexplore.ieee.org/document/10445189/). Follow the [MATLAB repository](https://github.com/larrylai1997/KTPSO-UAV-WSN) for implementation status and future releases.
+**MATLAB source** · [KTPSO.m](https://github.com/larrylai1997/KTPSO-UAV-WSN/blob/main/algorithms/KTPSO.m) is now public. You can inspect the optimizer and its exemplar updates, but the file cannot run on its own. We will publish the remaining code in the [MATLAB repository](https://github.com/larrylai1997/KTPSO-UAV-WSN) in future updates.
+
+The original supplementary files are available on [IEEE Xplore](https://ieeexplore.ieee.org/document/10445189/).
 
 ## Why plan the network and the flight together?
 
