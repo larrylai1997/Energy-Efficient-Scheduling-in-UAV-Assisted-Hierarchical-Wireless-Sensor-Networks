@@ -10,8 +10,6 @@ This guide explains how the paper's energy-efficient UAV-assisted hierarchical a
 
 **MATLAB source** · [KTPSO.m](https://github.com/larrylai1997/KTPSO-UAV-WSN/blob/main/algorithms/KTPSO.m) is now public. You can inspect the optimizer and its exemplar updates, but the file cannot run on its own. We will publish the remaining code in the [MATLAB repository](https://github.com/larrylai1997/KTPSO-UAV-WSN) in future updates.
 
-The original supplementary files are available on [IEEE Xplore](https://ieeexplore.ieee.org/document/10445189/).
-
 ## Why plan the network and the flight together?
 
 Imagine moving a cluster head closer to a group of sensors. The sensors may need less energy to reach it, but the UAV may have to fly farther to collect the aggregated data. Even with the same flight path, two nearby clusters transmitting at the same time can slow each other down.
